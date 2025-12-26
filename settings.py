@@ -1,0 +1,3 @@
+MIDDLEWARE += [
+    "core.middleware.SerializerTraceMiddleware",
+]
